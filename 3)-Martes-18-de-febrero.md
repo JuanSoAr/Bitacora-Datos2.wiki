@@ -13,4 +13,4 @@ Existe en todo programa y define como esta diseñada la memoria de mi programa
 "Insertar imagen"
 
 * Existe solo una copia de todos los programas de ejecución 
-* EL stak y el haep crecen en dirección contraria y estas no deben cruzarse  
+* EL Stak y el Heap crecen en dirección contraria y estas no deben cruzarse  
