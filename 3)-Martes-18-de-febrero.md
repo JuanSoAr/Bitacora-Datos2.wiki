@@ -70,5 +70,5 @@ Por medio de:
 * Mas trabajo para el programador
 * Aumenta el error 
 
-
+*Se hizo una introducción a punteros la cual aparecerá en la proxima fecha por cuestion de orden al estudiar 
 
