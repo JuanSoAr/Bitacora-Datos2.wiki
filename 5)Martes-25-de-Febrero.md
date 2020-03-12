@@ -12,3 +12,9 @@
 * Reclamo automático de la memoria 
 * Elimina a todos las que no son llamadas 
 * desfragmetadas 
+
+## Little endian:
+* El byte menos significativo se almacena en la dirección de memoria más baja.
+
+## Big endian:
+* El byte menos significativo se almacena en la dirección de memoria más alta.
