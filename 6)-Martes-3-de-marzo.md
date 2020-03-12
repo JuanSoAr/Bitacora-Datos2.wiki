@@ -33,8 +33,19 @@
 ### Acoplamiento y cohesión: 
 Se necesita que un programa tenga alta cohesión(alta relación entre clase) y bajo acoplamiento(baja dependencia entre clase) 
 
+## UML:
+* Estándar
+* Planos de software
+* Desarrollo de soluciones de manera formal 
 
+## Modelado:
+* Simplificación de algo en la vida real 
 
+## Funcional:
+* Casos de uso->captura el modelado del sistema,subsistema,clases  y componente --> (Sistemas-Personas)
+
+## Diagrama de clases:
+* Muestra objetos y los relaciona entre ellos 
 
 
 
