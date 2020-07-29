@@ -1,4 +1,10 @@
-* Clase magistral sobre UML,patrones de diseño y calidad del software
+* Diagrama de Componentes;
+
+* Diagrama de Deploymanr
+
+*Diagarma de secuencia 
+
+
 
 ***
 
