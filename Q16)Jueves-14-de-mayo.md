@@ -28,13 +28,15 @@ Dos o mas llaves tiene el mismo indice
 ### Pathfinding:
 - Algorimo utilizado para la resolución de laberintos, se implementa normalmente utilizando una matriz siendo las celdas utilizadas como nodos
 
-## Formas de implementarlos:
-Sin obstáculos:
+## Formas de implementarlos
+- Sin obstáculos
    - Muevo el eje x cuanto sea necesario hasta que llegue al mismo x que el objetivo y lo mismo con el eje y
-Random Bouncing:
+- Random Bouncing
    - Se mueve de forma random para encontrar el objetivo
-Breadth-First Search:
+- Breadth-First Search
    - Onda expansiva para encontrar la mejor ruta
-Distance-First Search
+- Distance-First Search
   -  Asigana prioridad segun el eje X y Y 
   -  Usar de forma iterativa 
+
+Actividad en Zoom
