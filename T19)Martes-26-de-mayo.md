@@ -17,7 +17,10 @@
 - Solucinar cada problema pequeño y por medio de recursvidad soluciono el problema mas grande
 - Una vez que haya un problema tan pequeño que no se puede dividir se alcanzan los casos base y son esos los que se trabajan
 - Se suelen buscar múltiples soluciones de forma paralela
-Ejempos.
+
+## Ejempos.
+
 QuickSort
+
 Karatsuba Algoritm
 
