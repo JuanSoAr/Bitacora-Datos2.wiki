@@ -1,1 +1,1 @@
-a
+- Reunion con cada uno de los grupos con el proyecto 2
