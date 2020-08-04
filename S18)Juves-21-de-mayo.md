@@ -14,4 +14,8 @@ F = G + H, Formula para escoger nodos
 
 G: Costo estimado para moverse del punto inicial a un cuadrado dado en la cuadrícula
 
+Movimiento horizontal o vertical vale 10 y el diagonal 14
+
+H: Costo estimado para moverse de un cuadrado dado hasta su destino final
+
 - Soluciones a ejercicios Pathfinding (A*)
