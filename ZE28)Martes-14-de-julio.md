@@ -5,6 +5,6 @@ Algorimos de compresion:
 - LZ77
 - Huffman
 - LZW
-- LZ88
+- LZ78
 
-- Se explico el funcionamiento de LZ77 de compresion y descompresion
+- Se explico el funcionamiento del Huffman de compresion y descompresion
